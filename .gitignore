@@ -1,0 +1,17 @@
+# File media hasil download
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.part
+*.ytdl
+downloads/
+
+# File sensitif (browser cookies)
+cookies.txt
+*.cookies
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
