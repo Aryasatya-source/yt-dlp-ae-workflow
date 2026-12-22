@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yt-dlp-ae-workflow"
+version = "2.0.0"
+description = "Downloader video/audio multi-platform (YouTube, TikTok, Instagram) siap After Effects dengan tampilan terminal minimalis ala Hermes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "M. Arya Satya" }
+]
+keywords = ["yt-dlp", "after-effects", "youtube", "tiktok", "instagram", "cli", "tui", "downloader"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "yt-dlp>=2025.1.0",
+    "rich>=13.7.0",
+    "questionary>=2.0.1",
+]
+
+[project.scripts]
+ytdl = "ytdl_ae.app:main"
+ytdl-ae = "ytdl_ae.app:main"
+
+[project.urls]
+Homepage = "https://github.com/Aryasatya-source/yt-dlp-ae-workflow"
+Repository = "https://github.com/Aryasatya-source/yt-dlp-ae-workflow"
+Issues = "https://github.com/Aryasatya-source/yt-dlp-ae-workflow/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

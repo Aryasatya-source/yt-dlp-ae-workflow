@@ -1,17 +1,50 @@
-# File media hasil download
+# Media & hasil unduhan
+downloads/
+YouTube/
+TikTok/
+Instagram/
+Other/
 *.mp4
 *.mkv
 *.webm
-*.m4a
+*.mov
+*.avi
+*.flv
 *.mp3
+*.wav
+*.m4a
+*.aac
+*.opus
+*.flac
 *.part
 *.ytdl
-downloads/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.srt
+*.vtt
 
-# File sensitif (browser cookies)
+# Cookies & konfigurasi pribadi
 cookies.txt
 *.cookies
+links.txt
+config.json
 
-# File sistem Windows
+# Python packaging & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# OS & Editor
+.DS_Store
 Thumbs.db
-Desktop.ini
+desktop.ini
+.vscode/
+.idea/

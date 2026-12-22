@@ -1,0 +1,6 @@
+# Daftar URL untuk mode batch (ytdl --batch links.txt)
+# Baris kosong dan baris yang diawali '#' akan diabaikan otomatis.
+
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
+https://www.tiktok.com/@username/video/1234567890123456789
+https://www.instagram.com/reel/EXAMPLECODE/
