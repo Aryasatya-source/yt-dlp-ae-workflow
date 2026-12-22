@@ -128,3 +128,41 @@ def print_header(
     console.print(f"  [muted]{status_line}[/muted]")
     console.print(Rule(characters=glyphs.rule, style=ACCENT))
     console.print()
+
+
+ASCII_LOGO = """\
+  ;:                                                   ;:
+  COOF;                                            ;IOOC
+   :ENNQOF1             ;IGEAAEGI;             1FOQNNA:
+     ;OQNNNNDEC:     :FDQDAGGGEODQDG:     :CGHBNNNQO1
+      1IIIGAHQBBDAF;CQNE; ;1     ;ENQI;IADBBBDAGIII1
+      :IOHOAEGGEAHDQBBC   ENQOF1:  1BBQDHAEGGEAOHOI:
+         CAOOOOOAAEHBH  : GNNNNNHC  ONHEAAOOOOOAI
+           :CICIIFFEBBC   ENBHG1:  1BNEFFIICIC;
+            ;IEEGFICFQNE; 11     ;GBBGCIFGEEI;
+                     :GDQDEFFFGAHQQE;
+                        ;IEAOAAEF1"""
+
+
+def print_header(
+    console: Console,
+    version: str,
+    status_line: str,
+    glyphs: Glyphs,
+) -> None:
+    """Render a compact Hermes-style horizontal header without heavy box clutter."""
+    console.print()
+    console.print(Text(ASCII_LOGO, style=ACCENT))
+    console.print(Rule(characters=glyphs.rule, style=ACCENT))
+    title = Text()
+    title.append("  ytdl-ae", style=f"bold {ACCENT}")
+    title.append(f"  v{version}", style=MUTED)
+    title.append(f"  {glyphs.bullet}  ", style=MUTED)
+    title.append(
+        "YouTube · TikTok · Instagram" if glyphs is UNICODE_GLYPHS else "YouTube | TikTok | Instagram",
+        style=TEXT,
+    )
+    console.print(title)
+    console.print(f"  [muted]{status_line}[/muted]")
+    console.print(Rule(characters=glyphs.rule, style=ACCENT))
+    console.print()
